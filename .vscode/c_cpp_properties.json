@@ -1,0 +1,14 @@
+{
+  "configurations": [
+    {
+      "cStandard": "c11",
+      "compilerPath": "D:\\MinGW\\bin\\gcc.exe",
+      "includePath": [
+        "${{workspaceFolder}}/**"
+      ],
+      "intelliSenseMode": "windows-gcc-x64",
+      "name": "Win32"
+    }
+  ],
+  "version": 4
+}

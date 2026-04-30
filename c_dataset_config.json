@@ -1,0 +1,71 @@
+{
+  "competition": "East China Cup Mathematical Modeling C",
+  "source_url": "http://118.196.107.100:8000",
+  "download_url": "https://ai.download.qpalpha.com/competitions/train_dataset.zip",
+  "dataset_dir": "train_dataset",
+  "dataset_names": [
+    "dataset0",
+    "dataset1",
+    "dataset2",
+    "dataset3",
+    "dataset4",
+    "dataset5",
+    "dataset6",
+    "dataset7",
+    "dataset8",
+    "dataset9",
+    "dataset10",
+    "dataset11",
+    "dataset12",
+    "dataset13",
+    "dataset14",
+    "dataset15",
+    "dataset16",
+    "dataset17",
+    "dataset18",
+    "dataset19",
+    "dataset20",
+    "dataset21",
+    "dataset22",
+    "dataset23",
+    "dataset24",
+    "dataset25",
+    "dataset26",
+    "dataset27",
+    "dataset28",
+    "dataset29"
+  ],
+  "ohlcv_file_template": "{dataset}_train_ohlcv.npy",
+  "extreme_file_template": "{dataset}_train_extreme_intervals.npy",
+  "ohlcv_columns": {
+    "0": "index",
+    "1": "open",
+    "2": "high",
+    "3": "low",
+    "4": "close",
+    "5": "volume",
+    "6": "Ret5",
+    "7": "Ret60"
+  },
+  "model_input_columns": [
+    "open",
+    "high",
+    "low",
+    "close",
+    "volume"
+  ],
+  "target_columns": [
+    "Ret5",
+    "Ret60"
+  ],
+  "extreme_intervals": {
+    "shape": "(N, 2)",
+    "dtype": "int64",
+    "semantics": "Each row [start, end] is a closed interval matched against the index column."
+  },
+  "submission_io_note": {
+    "factor_py_input": "The evaluator passes data with shape (T, 5): [open, high, low, close, volume].",
+    "predict_py_output": "Signals must have shape (T, 2): Ret5 signal, Ret60 signal.",
+    "do_not_use_as_feature": "The train ohlcv files contain index, Ret5, and Ret60 for local training/analysis, but those are not model inputs during evaluation."
+  }
+}
