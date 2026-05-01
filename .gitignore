@@ -1,0 +1,6 @@
+# Local training data is large and should not be committed.
+train_dataset/
+
+# Local generated/cache files.
+__pycache__/
+*.py[cod]
