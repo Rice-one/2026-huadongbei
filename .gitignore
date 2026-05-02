@@ -6,3 +6,11 @@ tables/
 # Local generated/cache files.
 __pycache__/
 *.py[cod]
+factor_analysis_*smoke*/
+feature_shuffle_smoke*/
+
+# Local model artifacts and submission archives.
+models/
+models_*/
+submission*.zip
+submission*.tar.gz
